@@ -2,7 +2,7 @@
 {
 "id": 1,
 "title": "Neon Drift Colony",
-"imageUrl": "[https://picsum.photos/seed/ai1/800/600](https://picsum.photos/seed/ai1/800/600)",
+"imageUrl": "https://picsum.photos/seed/ai1/800/600",
 "prompt": "a futuristic space colony drifting near a neon gas giant, glowing lights, ultra detailed, cinematic sci-fi scene",
 "category": "Sci-Fi",
 "model": "Midjourney v6",
@@ -15,7 +15,7 @@
 {
 "id": 2,
 "title": "Pixel Samurai Duel",
-"imageUrl": "[https://picsum.photos/seed/ai2/800/600](https://picsum.photos/seed/ai2/800/600)",
+"imageUrl": "https://picsum.photos/seed/ai2/800/600",
 "prompt": "pixel art style samurai duel at sunset, retro game aesthetic, 16-bit colors",
 "category": "Pixel Art",
 "model": "Stable Diffusion",
@@ -28,7 +28,7 @@
 {
 "id": 3,
 "title": "Dragon Sky Kingdom",
-"imageUrl": "[https://picsum.photos/seed/ai3/800/600](https://picsum.photos/seed/ai3/800/600)",
+"imageUrl": "https://picsum.photos/seed/ai3/800/600",
 "prompt": "floating fantasy kingdom with dragons flying through clouds, golden castles, epic fantasy art",
 "category": "Fantasy",
 "model": "DALL·E 3",
@@ -41,7 +41,7 @@
 {
 "id": 4,
 "title": "Rainy Neon Alley",
-"imageUrl": "[https://picsum.photos/seed/ai4/800/600](https://picsum.photos/seed/ai4/800/600)",
+"imageUrl": "https://picsum.photos/seed/ai4/800/600",
 "prompt": "cyberpunk alley in heavy rain, neon signs reflecting on wet streets, futuristic cityscape",
 "category": "Cyberpunk",
 "model": "SDXL",
@@ -54,7 +54,7 @@
 {
 "id": 5,
 "title": "Melting Reality Clock",
-"imageUrl": "[https://picsum.photos/seed/ai5/800/600](https://picsum.photos/seed/ai5/800/600)",
+"imageUrl": "https://picsum.photos/seed/ai5/800/600",
 "prompt": "surreal melting clock over desert landscape, dreamlike composition inspired by abstract reality",
 "category": "Surreal",
 "model": "DALL·E 3",
@@ -67,7 +67,7 @@
 {
 "id": 6,
 "title": "Retro Sunset Grid",
-"imageUrl": "[https://picsum.photos/seed/ai6/800/600](https://picsum.photos/seed/ai6/800/600)",
+"imageUrl": "https://picsum.photos/seed/ai6/800/600",
 "prompt": "vaporwave sunset with purple sky, neon grid floor, 80s retro aesthetics",
 "category": "Vaporwave",
 "model": "Stable Diffusion",
@@ -80,7 +80,7 @@
 {
 "id": 7,
 "title": "Mountain Reflection Lake",
-"imageUrl": "[https://picsum.photos/seed/ai7/800/600](https://picsum.photos/seed/ai7/800/600)",
+"imageUrl": "https://picsum.photos/seed/ai7/800/600",
 "prompt": "hyper realistic mountain lake reflection during sunrise, natural colors, sharp detail",
 "category": "Realistic",
 "model": "SDXL",
@@ -93,7 +93,7 @@
 {
 "id": 8,
 "title": "Minimal Line Face",
-"imageUrl": "[https://picsum.photos/seed/ai8/800/600](https://picsum.photos/seed/ai8/800/600)",
+"imageUrl": "https://picsum.photos/seed/ai8/800/600",
 "prompt": "minimalist single line face drawing, clean white background, modern art style",
 "category": "Minimal",
 "model": "DALL·E 3",
@@ -106,7 +106,7 @@
 {
 "id": 9,
 "title": "Steam Engine Airship",
-"imageUrl": "[https://picsum.photos/seed/ai9/800/600](https://picsum.photos/seed/ai9/800/600)",
+"imageUrl": "https://picsum.photos/seed/ai9/800/600",
 "prompt": "steampunk airship with brass gears and steam engines flying above clouds",
 "category": "Steampunk",
 "model": "Midjourney v6",
@@ -119,7 +119,7 @@
 {
 "id": 10,
 "title": "Alien Forest Glow",
-"imageUrl": "[https://picsum.photos/seed/ai10/800/600](https://picsum.photos/seed/ai10/800/600)",
+"imageUrl": "https://picsum.photos/seed/ai10/800/600",
 "prompt": "bioluminescent alien forest with glowing plants and strange creatures, deep sci-fi setting",
 "category": "Sci-Fi",
 "model": "SDXL",
@@ -132,7 +132,7 @@
 {
 "id": 11,
 "title": "Pixel Space Adventure",
-"imageUrl": "[https://picsum.photos/seed/ai11/800/600](https://picsum.photos/seed/ai11/800/600)",
+"imageUrl": "https://picsum.photos/seed/ai11/800/600",
 "prompt": "pixel art spaceship exploring colorful galaxy, retro arcade style",
 "category": "Pixel Art",
 "model": "Stable Diffusion",
@@ -145,7 +145,7 @@
 {
 "id": 12,
 "title": "Wizard Crystal Cave",
-"imageUrl": "[https://picsum.photos/seed/ai12/800/600](https://picsum.photos/seed/ai12/800/600)",
+"imageUrl": "https://picsum.photos/seed/ai12/800/600",
 "prompt": "fantasy wizard inside glowing crystal cave casting magic spell, vibrant lighting",
 "category": "Fantasy",
 "model": "Midjourney v6",
@@ -158,7 +158,7 @@
 {
 "id": 13,
 "title": "Cyber City Skyline",
-"imageUrl": "[https://picsum.photos/seed/ai13/800/600](https://picsum.photos/seed/ai13/800/600)",
+"imageUrl": "https://picsum.photos/seed/ai13/800/600",
 "prompt": "massive cyberpunk city skyline at night, glowing skyscrapers, flying cars",
 "category": "Cyberpunk",
 "model": "DALL·E 3",
@@ -171,7 +171,7 @@
 {
 "id": 14,
 "title": "Floating Dream Islands",
-"imageUrl": "[https://picsum.photos/seed/ai14/800/600](https://picsum.photos/seed/ai14/800/600)",
+"imageUrl": "https://picsum.photos/seed/ai14/800/600",
 "prompt": "surreal floating islands with waterfalls in the sky, dreamy pastel colors",
 "category": "Surreal",
 "model": "SDXL",
@@ -184,7 +184,7 @@
 {
 "id": 15,
 "title": "Retro Wave Drive",
-"imageUrl": "[https://picsum.photos/seed/ai15/800/600](https://picsum.photos/seed/ai15/800/600)",
+"imageUrl": "https://picsum.photos/seed/ai15/800/600",
 "prompt": "vaporwave car driving into neon sunset horizon, synthwave style",
 "category": "Vaporwave",
 "model": "Midjourney v6",
